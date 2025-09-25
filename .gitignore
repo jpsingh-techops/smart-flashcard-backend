@@ -1,0 +1,70 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.pot
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# ---- FastAPI / SQLModel ----
+instance/
+*.db
+*.sqlite3
+
+# ---- PostgreSQL ----
+*.sql
+*.dump
+
+# ---- Bytecode & Cache ----
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+dist/
+build/
+pip-wheel-metadata/
+.cache/
+.pytest_cache/
+
+# ---- Jupyter / Notebooks ----
+.ipynb_checkpoints
+*.ipynb
+
+# ---- Editors & IDEs ----
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# ---- Testing & Coverage ----
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ---- Environment Variables ----
+.env
+.env.*
+*.ini
+*.cfg
+*.toml
+
+# ---- Logs ----
+*.log
+logs/
+".venv/" 
